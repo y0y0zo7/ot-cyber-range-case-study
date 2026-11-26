@@ -33,10 +33,53 @@ The virtual network represents industrial and enterprise zones. The physical mod
 
 The team also developed CyberRanger AI, an application using Retrieval-Augmented Generation (RAG) to produce context-aware training scenarios, with human review and controlled adversary emulation. This was a team feature, not my individual AI implementation.
 
+### Physical network
+
+The physical network combines a switch, virtualized enterprise and industrial systems, a programmable logic controller (PLC), and a motor representing the physical process. It connects the cyber range's virtual environment to the physical model so that learners can observe industrial effects rather than only computer-based events.
+
+![Physical network diagram](assets/physical-network.png)
+
+*Source: team final presentation, slide 8. Educational lab topology; not a production network.*
+
+### Logical network
+
+The logical network follows the Purdue model, separating enterprise services, industrial operations, supervisory control, basic control and the physical process. A historian mirror represents the intermediate Level 3.5 zone. The eight Virtual Local Area Networks (VLANs) support segmentation across the simulated environment.
+
+![Logical Purdue-model network diagram](assets/logical-network.png)
+
+*Source: team final presentation, slide 9.*
+
+## Educational attack playbooks
+
+The team produced two practical scenarios inspired by documented threat actors. The purpose was to support both red team exercises and blue team investigation in the controlled academic range. The original playbooks contain red team objectives, defender-facing artefacts, and recommended mitigations and remediation measures. The team researched the scenarios, tested individual components in local lab environments, and integrated the validated exercises into the range.
+
+### Playbook 1 — Volt Typhoon
+
+The scenario is based on an Advanced Persistent Threat (APT) associated with critical infrastructure targeting. It explores the risk of enterprise network compromise affecting industrial systems. The simulated industrial portion is an educational interpretation, not a claim that the real actor executed the same scenario.
+
+**Defensive learning outcomes:** identify suspicious enterprise activity, evaluate the importance of IT/OT segmentation, and understand the role of timely patching, least privilege and restrictions on unnecessary remote access.
+
+![Playbook 1 overview — Volt Typhoon](assets/playbook-1-volt-typhoon.png)
+
+*Source: team final presentation, slide 11; final report, Section 7.3 and Appendix A.*
+
+### Playbook 2 — LockBit
+
+The scenario is based on ransomware-as-a-service and its potential to disrupt industrial operations. It illustrates the importance of protecting business systems and limiting disruption in environments connected to industrial processes.
+
+**Defensive learning outcomes:** investigate suspicious account activity, evaluate account security and password policies, and understand the importance of authentication safeguards and firewall controls in reducing ransomware risk.
+
+![Playbook 2 overview — LockBit](assets/playbook-2-lockbit.png)
+
+*Source: team final presentation, slide 12; final report, Section 7.4 and Appendix B.*
+
+These are portfolio summaries of the team's educational playbooks. Operational attack instructions, exploit code, exact configurations, credentials and complete playbook appendices are not published here.
+
 ## What we tested
 
 - Network connectivity and VLAN configuration across physical and virtual components.
-- Repeatability of training exercises and integration with defender-facing materials.
+- Repeatability of the Volt Typhoon and LockBit training exercises and integration with defender-facing materials.
+- Local scenario validation before integration into the cyber range, as documented in Section 7.2 of the report.
 - Team evaluation of context-free versus context-aware AI-generated scenarios.
 
 ## What failed
@@ -64,6 +107,6 @@ Industrial networking, PLCs, VLANs, network segmentation, VMware, Windows, Linux
 
 ## Evidence and confidentiality
 
-Based on the team final report (printed pages 12, 15, 45, 99 and 250) and final presentation (slides 5–7, 13, 16–20 and 31). Only high-level descriptions and selected slides are included. No internal addressing, credentials, detailed attack procedures or full restricted report are distributed. All project results are team results unless explicitly identified as my contributions.
+Based on the team final report (Sections 6.2, 6.4, 7.2–7.4, Appendices A and B, and the individual contribution record) and final presentation (slides 7–9, 11–12 and 31). Only high-level descriptions and selected slides are included. No internal addressing, credentials, detailed attack procedures or full restricted report are distributed. All project results are team results unless explicitly identified as my contributions.
 
 [Back to portfolio](https://github.com/y0y0zo7)
