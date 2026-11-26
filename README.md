@@ -29,7 +29,6 @@ The virtual network represents industrial and enterprise zones. The physical mod
 
 ![Physical power generation and city model](assets/physical-model.png)
 
-*Source: team final presentation, slide 7.*
 
 The team also developed CyberRanger AI, an application using Retrieval-Augmented Generation (RAG) to produce context-aware training scenarios, with human review and controlled adversary emulation. This was a team feature, not my individual AI implementation.
 
@@ -39,7 +38,6 @@ The physical network combines a switch, virtualized enterprise and industrial sy
 
 ![Physical network diagram](assets/physical-network.png)
 
-*Source: team final presentation, slide 8. Educational lab topology; not a production network.*
 
 ### Logical network
 
@@ -47,7 +45,6 @@ The logical network follows the Purdue model, separating enterprise services, in
 
 ![Logical Purdue-model network diagram](assets/logical-network.png)
 
-*Source: team final presentation, slide 9.*
 
 ## Educational attack playbooks
 
@@ -61,7 +58,6 @@ The scenario is based on an Advanced Persistent Threat (APT) associated with cri
 
 ![Playbook 1 overview — Volt Typhoon](assets/playbook-1-volt-typhoon.png)
 
-*Source: team final presentation, slide 11; final report, Section 7.3 and Appendix A.*
 
 ### Playbook 2 — LockBit
 
@@ -71,7 +67,6 @@ The scenario is based on ransomware-as-a-service and its potential to disrupt in
 
 ![Playbook 2 overview — LockBit](assets/playbook-2-lockbit.png)
 
-*Source: team final presentation, slide 12; final report, Section 7.4 and Appendix B.*
 
 These are portfolio summaries of the team's educational playbooks. Operational attack instructions, exploit code, exact configurations, credentials and complete playbook appendices are not published here.
 
