@@ -30,7 +30,7 @@ The virtual network represents industrial and enterprise zones. The physical mod
 ![Physical power generation and city model](assets/physical-model.png)
 
 
-The team also developed CyberRanger AI, an application using Retrieval-Augmented Generation (RAG) to produce context-aware training scenarios, with human review and controlled adversary emulation. This was a team feature, not my individual AI implementation.
+The team also developed CyberRanger AI, an application using Retrieval-Augmented Generation (RAG) to produce context-aware training scenarios, with human review and controlled adversary emulation.
 
 ### Physical network
 
@@ -102,6 +102,6 @@ Industrial networking, PLCs, VLANs, network segmentation, VMware, Windows, Linux
 
 ## Evidence and confidentiality
 
-Based on the team final report (Sections 6.2, 6.4, 7.2–7.4, Appendices A and B, and the individual contribution record) and final presentation (slides 7–9, 11–12 and 31). Only high-level descriptions and selected slides are included. No internal addressing, credentials, detailed attack procedures or full restricted report are distributed. All project results are team results unless explicitly identified as my contributions.
+Based on the team final report (Sections 6.2, 6.4, 7.2–7.4, Appendices A and B, and the individual contribution record) and final presentation (slides 7–9, 11–12 and 31). Only high-level descriptions and selected slides are included. No internal addressing, credentials, detailed attack procedures or full restricted report are distributed.
 
 [Back to portfolio](https://github.com/y0y0zo7)
